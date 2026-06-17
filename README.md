@@ -117,6 +117,3 @@ Alasan: Cocok dengan skill Python dan minat pada bidang Data
 
 
 ---
-
-Kalau kamu ingin saya bantu membuat file rules.json atau main.py dengan forward chaining juga, tinggal beri tahu saja!
-```
